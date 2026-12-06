@@ -52,6 +52,9 @@ cd torphisher
 pip install colorama
 
 # 4. Launch the tool.
+cd TORPHISHER_V2.0 
+git clone https://github.com/tordiss-droid/TORPHISHER_V2.0.git
+cd TORPHISHER_V2.0
 python3 torphisher.py
 
 ACCESS PASSCODE= TORDISSX86
