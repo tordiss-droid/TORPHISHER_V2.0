@@ -25,7 +25,7 @@ def lock_screen():
         if code == "TORDISSX86":
             break
         else:
-            print(Fore.RED + "[!!] ACCESS DENIED [!!]")
+            print(Fore.RED + "[!!] INVALID PASSCODE [!!]")
             time.sleep(1)
     clear()
     print(Fore.CYAN + Style.BRIGHT + "PASSCODE[✓]")
@@ -36,29 +36,33 @@ def lock_screen():
 
 lock_screen()
 
-#FIRST  MENU ACCESS GRANTED
+#FIRST  MENU 
 while True:
     clear()
-    print(Fore.LIGHTRED_EX + Style.BRIGHT + "  ============TORPHISHER ============")
+    print(Fore.LIGHTCYAN_EX + Style.BRIGHT + "  ============TORPHISHER ============")
     print("")
-    print(Fore.BLUE + Style.BRIGHT + "[00] Start Torphisher")
-    print(Fore.BLUE + Style.BRIGHT + "[01] Check Server")
-    print(Fore.BLUE + Style.BRIGHT + "[02] Torphisher version__")
+    print(Fore.BLUE + Style.BRIGHT + "[1] Start Torphisher")
+    print(Fore.BLUE + Style.BRIGHT + "[2] Check Server")
+    print(Fore.BLUE + Style.BRIGHT + "[3] Torphisher version__")
     print("")
     print(Fore.CYAN + "[>] Select : ", end="", flush=True)
     choice = input("")
 
-    if choice == "00":
+    if choice == "1":
         clear()
         print(Fore.RED + Style.BRIGHT + "PLEASE WAIT")
         break
 
-    elif choice == "01":
+    elif choice == "2":
         clear()
         print(Fore.GREEN + Style.BRIGHT + "[>>] TORPHISHER IS ONLINE")
         time.sleep(2.5)
+    elif choice == "3":
+        clear()
+        print(Fore.LIGHTGREEN_EX +  "==== TORPHISHER VERSION 2.0 ===")
+        time.sleep(2.2)
     else:
-        print(Fore.RED + "==== TORPHISHER VERSION 2.0 ====")
+        print(Fore.RED + "==INVALID SELECTION==")
         time.sleep(2)
 
 
