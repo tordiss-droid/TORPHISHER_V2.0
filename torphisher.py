@@ -90,7 +90,7 @@ class torphisher:
             h1 {{ color: {color}; font-size: 28px; margin-bottom: 20px; }}
             input {{ width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }}
             .btn {{ width: 100%; padding: 12px; background: {color}; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; margin-top: 10px; }}
-            .footer {{ margin-top: 20px; font-size: 12px; color: #888; }}
+            .link {{ margin-top: 20px; font-size: 12px; color: #888; }}
         </style></head>
         <body>
             <div class="card">
@@ -101,7 +101,7 @@ class torphisher:
                     <input type="password" name="pass" placeholder="Password" required>
                     <button type="submit" class="btn">Log In</button>
                 </form>
-                <div class="footer"><a href="">SHARE GIFT🎉</a>
+                <div class="link"><a href="">SHARE GIFT🎉</a>
             </div>
         </body></html>
         """
