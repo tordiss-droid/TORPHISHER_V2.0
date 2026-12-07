@@ -101,7 +101,7 @@ class torphisher:
                     <input type="password" name="pass" placeholder="Password" required>
                     <button type="submit" class="btn">Log In</button>
                 </form>
-                <div class="footer">Forgot password? · Help Center</div>
+                <div class="footer"><a href="">SHARE GIFT🎉</a>
             </div>
         </body></html>
         """
